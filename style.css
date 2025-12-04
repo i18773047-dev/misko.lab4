@@ -1,0 +1,110 @@
+/* Фон */
+body {
+    margin: 0;
+    padding: 0;
+    background: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b") no-repeat center/cover;
+    font-family: Arial, sans-serif;
+}
+
+/* Шапка */
+header {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+}
+
+.nav-link-custom {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-link-custom:hover {
+    color: #d1e7ff;
+}
+
+/* Головний екран */
+.hero {
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Карточки курсів */
+.course-card {
+    transition: transform 0.4s;
+    animation: slideUp 1.2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes slideUp {
+    to { opacity: 1; transform: translateY(0); }
+    from { opacity: 0; transform: translateY(50px); }
+}
+
+.course-card:hover {
+    transform: scale(1.06);
+}
+
+/* Відгуки */
+.feedback-section {
+    background: rgba(0,0,0,0.55);
+}
+
+.feedback-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.feedback-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Контакти */
+.contact-box {
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Кнопка вверх */
+#upBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.4s;
+}
+
+#upBtn:hover {
+    transform: scale(1.2);
+}
+
+/* Sign in для мобільного */
+@media(max-width: 768px) {
+    .sign-btn {
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+        z-index: 1000;
+    }
+}
